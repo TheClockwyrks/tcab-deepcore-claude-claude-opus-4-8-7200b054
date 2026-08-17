@@ -1,0 +1,137 @@
+{
+  "dimensions": 2,
+  "field": {
+    "width": 160,
+    "height": 160
+  },
+  "durationMs": 450,
+  "fps": 30,
+  "loop": false,
+  "emitters": [
+    {
+      "name": "chips",
+      "shape": "point",
+      "position": [
+        80.0,
+        92.0,
+        0.0
+      ],
+      "extent": {
+        "radius": 1.0,
+        "size": [
+          1.0,
+          1.0,
+          0.0
+        ]
+      },
+      "emission": {
+        "mode": "burst",
+        "count": 18,
+        "atMs": 0.0
+      },
+      "lifetimeMs": 400.0,
+      "lifetimeSpread": 110.0,
+      "speed": 230.0,
+      "speedSpread": 90.0,
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "coneAngle": 72.0,
+      "seed": 24,
+      "forces": {
+        "gravity": 620.0,
+        "drag": 2.2
+      },
+      "particle": {
+        "sizeCurve": {
+          "interp": "ease-out",
+          "from": 3.5,
+          "to": 1.0
+        },
+        "opacityCurve": {
+          "interp": "ease-out",
+          "from": 1.0,
+          "to": 0.0
+        },
+        "colorGradient": [
+          {
+            "color": "#5a2018",
+            "at": 0.0
+          },
+          {
+            "color": "#3a1512",
+            "at": 1.0
+          }
+        ],
+        "stretch": 0.4
+      }
+    },
+    {
+      "name": "embers",
+      "shape": "point",
+      "position": [
+        80.0,
+        90.0,
+        0.0
+      ],
+      "extent": {
+        "radius": 1.0,
+        "size": [
+          1.0,
+          1.0,
+          0.0
+        ]
+      },
+      "emission": {
+        "mode": "burst",
+        "count": 8,
+        "atMs": 0.0
+      },
+      "lifetimeMs": 460.0,
+      "lifetimeSpread": 140.0,
+      "speed": 180.0,
+      "speedSpread": 80.0,
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "coneAngle": 90.0,
+      "seed": 240,
+      "forces": {
+        "gravity": 300.0,
+        "drag": 1.4
+      },
+      "particle": {
+        "sizeCurve": {
+          "interp": "ease-out",
+          "from": 2.5,
+          "to": 0.5
+        },
+        "opacityCurve": {
+          "interp": "ease-out",
+          "from": 1.0,
+          "to": 0.0
+        },
+        "colorGradient": [
+          {
+            "color": "#ffd08a",
+            "at": 0.0
+          },
+          {
+            "color": "#ff6a2a",
+            "at": 0.5
+          },
+          {
+            "color": "#ff5220",
+            "at": 1.0
+          }
+        ]
+      }
+    }
+  ],
+  "forces": {},
+  "subEmitters": []
+}

@@ -1,0 +1,154 @@
+{
+  "dimensions": 2,
+  "field": {
+    "width": 200,
+    "height": 200
+  },
+  "durationMs": 1200,
+  "fps": 30,
+  "loop": false,
+  "emitters": [
+    {
+      "name": "ring",
+      "shape": "disc",
+      "position": [
+        100.0,
+        100.0,
+        0.0
+      ],
+      "extent": {
+        "radius": 8.0,
+        "size": [
+          1.0,
+          1.0,
+          0.0
+        ]
+      },
+      "emission": {
+        "mode": "burst",
+        "count": 36,
+        "atMs": 0.0
+      },
+      "lifetimeMs": 900.0,
+      "lifetimeSpread": 120.0,
+      "speed": 28.0,
+      "speedSpread": 12.0,
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "coneAngle": 180.0,
+      "seed": 121,
+      "forces": {
+        "drag": 1.6,
+        "radial": 260.0
+      },
+      "particle": {
+        "sizeCurve": {
+          "interp": "ease-out",
+          "from": 6.0,
+          "to": 1.0
+        },
+        "opacityCurve": {
+          "interp": "ease-out",
+          "from": 0.9,
+          "to": 0.0
+        },
+        "colorGradient": [
+          {
+            "color": "#fff2c8",
+            "at": 0.0
+          },
+          {
+            "color": "#ff6a2a",
+            "at": 0.4
+          },
+          {
+            "color": "#ff4a2a",
+            "at": 0.8
+          },
+          {
+            "color": "#3a1512",
+            "at": 1.0
+          }
+        ],
+        "stretch": 0.5
+      }
+    },
+    {
+      "name": "motes",
+      "shape": "disc",
+      "position": [
+        100.0,
+        100.0,
+        0.0
+      ],
+      "extent": {
+        "radius": 14.0,
+        "size": [
+          1.0,
+          1.0,
+          0.0
+        ]
+      },
+      "emission": {
+        "mode": "burst",
+        "count": 20,
+        "atMs": 0.0
+      },
+      "lifetimeMs": 1000.0,
+      "lifetimeSpread": 250.0,
+      "speed": 55.0,
+      "speedSpread": 30.0,
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "coneAngle": 46.0,
+      "seed": 122,
+      "forces": {
+        "drag": 1.0,
+        "radial": 60.0,
+        "turbulence": {
+          "amplitude": 6.0,
+          "scale": 0.04
+        },
+        "wind": [
+          0.0,
+          18.0,
+          0.0
+        ]
+      },
+      "particle": {
+        "sizeCurve": {
+          "interp": "ease-in-out",
+          "from": 2.0,
+          "to": 4.0
+        },
+        "opacityCurve": {
+          "interp": "ease-in-out",
+          "from": 0.9,
+          "to": 0.0
+        },
+        "colorGradient": [
+          {
+            "color": "#fff2c8",
+            "at": 0.0
+          },
+          {
+            "color": "#ff6a2a",
+            "at": 0.5
+          },
+          {
+            "color": "#ff4a2a",
+            "at": 1.0
+          }
+        ]
+      }
+    }
+  ],
+  "forces": {},
+  "subEmitters": []
+}
