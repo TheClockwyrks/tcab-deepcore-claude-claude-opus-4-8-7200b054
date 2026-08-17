@@ -325,8 +325,8 @@ export class UI {
     para(col2, y + 130, "MATERIALS & SCANNER", ["Resonite (rockbed) and Cryenite (deepstone) are buried at random spots. Buy the Scanner; it points to the nearest one you still need."]);
     para(col2, y + 250, "THE CORE RUN", ["Drill to the bottom, take the Core Sample, and race its 90-second timer back to the pad. Jettison (J) to flee if it will blow."]);
     para(col2, y + 370, "MODES", ["STANDARD: a death restores your last save (use the Save Pad!). HARDCORE: a death deletes the save and ends the run."]);
-    para(col2, y + 470, "CONTROLS", ["Move/drill: WASD or arrows · Thrust: W/Up/Space · Activate: E/Enter · Bag: I · Items: 1-6 · Jettison: J · Pause: Esc · Mute: M · Debug: `"]);
-    this.button(hit, ctx, "howtoback", STAGE_W / 2 - 80, STAGE_H - 60, 160, 40, "BACK", true, () => game.setScreen("title"));
+    para(col2, y + 455, "CONTROLS", ["Move/drill: WASD or arrows · Thrust: W/Up/Space · Activate: E/Enter · Bag: I · Items: 1-6 · Jettison: J · Pause: Esc · Mute: M · Debug: `"]);
+    this.button(hit, ctx, "howtoback", 40, STAGE_H - 52, 150, 38, "BACK", true, () => game.setScreen("title"));
   }
 
   // ---------- building & inventory panels ----------
