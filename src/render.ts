@@ -9,7 +9,7 @@ import { World, K, CORE_COL } from "./world";
 import { Sim } from "./sim";
 import { Camera } from "./camera";
 import { Assets } from "./assets";
-import { Game, BUILDINGS_LAYOUT, ROCKET_POS } from "./state";
+import { Game, BUILDINGS_LAYOUT, ROCKET_POS, CAVE_COL } from "./state";
 
 const FOOT = 75; // sprite pixel row the miner's feet sit at within the 80px frame
 const LIP = 9;
@@ -276,7 +276,7 @@ export class Renderer {
     ctx.fillRect(0, groundY + 14, STAGE_W, 6);
     // cave mouth near center
     const cm = this.assets.img("surface/cave_mouth");
-    if (cm) { const cx = CORE_COL * TILE + TILE / 2 - cam.x; ctx.drawImage(cm, cx - 80, groundY - 100, 160, 120); }
+    if (cm) { const cx = CAVE_COL * TILE + TILE / 2 - cam.x; ctx.drawImage(cm, cx - 80, groundY - 100, 160, 120); }
     // buildings
     const near = game.buildingAt();
     for (const b of BUILDINGS_LAYOUT) {

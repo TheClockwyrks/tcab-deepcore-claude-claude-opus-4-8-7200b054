@@ -22,14 +22,15 @@ export interface Building { id: string; x: number; y: number; w: number; h: numb
 
 // Surface building layout (world-space footprints; base rests at ground line y=TILE)
 export const BUILDINGS_LAYOUT: { id: Panel | "save-pad"; x: number; w: number; h: number }[] = [
-  { id: "fuel-depot", x: 200, w: 120, h: 136 },
-  { id: "ore-market", x: 400, w: 120, h: 136 },
-  { id: "save-pad", x: 600, w: 120, h: 136 },
-  { id: "upgrade-shop", x: 800, w: 120, h: 136 },
-  { id: "supply-depot", x: 1000, w: 120, h: 136 },
+  { id: "fuel-depot", x: 620, w: 120, h: 136 },
+  { id: "ore-market", x: 780, w: 120, h: 136 },
+  { id: "save-pad", x: 940, w: 120, h: 136 },
+  { id: "upgrade-shop", x: 1100, w: 120, h: 136 },
+  { id: "supply-depot", x: 1260, w: 120, h: 136 },
   { id: "launch-pad", x: 1560, w: 120, h: 136 },
 ];
-export const ROCKET_POS = { x: 1420, groundY: TILE }; // rocket base at ground line
+export const ROCKET_POS = { x: 1440, groundY: TILE }; // rocket base at ground line, left of the launch-pad gantry
+export const CAVE_COL = 5; // cave-mouth decoration, off to the side of the camp
 
 export class Game {
   screen: Screen = "title";

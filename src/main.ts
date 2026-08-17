@@ -136,6 +136,7 @@ export class App {
   // ---------- screen changes ----------
   onScreenChange(s: Screen) {
     this.ui.selection = 0;
+    if (s !== "in-mine") { this.transient.tip = null; this.transient.note = null; this.pendingTip = null; }
     if (s === "in-mine" && this.game.sim && this.game.world) {
       if (this.cameraWorldRows !== this.game.world.rows || !this.camera) {
         this.camera = new Camera(this.game.world.rows);
