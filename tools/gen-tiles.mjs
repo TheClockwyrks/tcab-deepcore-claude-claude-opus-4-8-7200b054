@@ -111,9 +111,10 @@ sprite("assets/tiles/stone_1.png", T, T, stoneTile(701));
   const o = new Ops();
   const rng = mulberry32(42);
   o.bg(P.tunnel);
-  for (let i = 0; i < 90; i++) {
+  // faint, low-contrast rubble grain (kept dark so a cavern doesn't read as sky)
+  for (let i = 0; i < 70; i++) {
     const x = rng() * T, y = rng() * T;
-    o.px(x, y, withAlpha(shade(P.tunnel, rng() < 0.5 ? 0.5 : -0.3), 0.3 + rng() * 0.3));
+    o.px(x, y, withAlpha(shade(P.tunnel, rng() < 0.7 ? -0.4 : 0.22), 0.18 + rng() * 0.18));
   }
   // faint rubble on the floor
   for (let i = 0; i < 10; i++) {
