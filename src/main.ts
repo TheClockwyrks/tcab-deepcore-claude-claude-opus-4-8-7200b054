@@ -212,6 +212,8 @@ export class App {
       this.updateContinuous(dt);
     }
     this.particles.update(dt);
+    // keep audio mute in sync with the toggle (button or key)
+    if (this.audio.muted !== g.muted) this.audio.setMuted(g.muted);
     // lava sound throttle
     this.lavaSoundAcc -= dt;
   }

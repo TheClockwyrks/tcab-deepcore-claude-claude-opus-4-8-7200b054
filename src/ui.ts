@@ -116,7 +116,7 @@ export class UI {
     const x1 = STAGE_W - 3 * (bw + 6);
     btn("bag", x1, "▤"); hit.add("bag", x1, by, bw, bh, () => game.panel = game.panel === "inventory" ? null : "inventory");
     btn("pause", x1 + bw + 6, "II"); hit.add("pause", x1 + bw + 6, by, bw, bh, () => { if (game.screen === "in-mine") game.setScreen("paused"); });
-    btn("mute", x1 + 2 * (bw + 6), game.muted ? "🔇" : "♪", game.muted); hit.add("mute", x1 + 2 * (bw + 6), by, bw, bh, () => {});
+    btn("mute", x1 + 2 * (bw + 6), game.muted ? "🔇" : "♪", game.muted); hit.add("mute", x1 + 2 * (bw + 6), by, bw, bh, () => { game.muted = !game.muted; });
 
     // ---- over-world cues ----
     this.drawScanner(ctx, game);
